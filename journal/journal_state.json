@@ -1,5 +1,19 @@
 {
- "open": [],
+ "open": [
+  {
+   "trade_id": "20261214-VEDL-LONG",
+   "date": "2026-12-14",
+   "signal_time": "12:55",
+   "symbol": "VEDL",
+   "direction": "LONG",
+   "entry": "233.40",
+   "stop": "232.55",
+   "target": "235.95",
+   "qty": 73,
+   "risk_ps": "0.85",
+   "shadow": false
+  }
+ ],
  "day_verdict_sent": {
   "2026-11-02": true,
   "2026-11-04": true,
