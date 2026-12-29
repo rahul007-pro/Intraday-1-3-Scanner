@@ -1,19 +1,5 @@
 {
- "open": [
-  {
-   "trade_id": "20261229-IRFC-SHORT",
-   "date": "2026-12-29",
-   "signal_time": "11:35",
-   "symbol": "IRFC",
-   "direction": "SHORT",
-   "entry": "75.75",
-   "stop": "76.15",
-   "target": "74.55",
-   "qty": 156,
-   "risk_ps": "0.40",
-   "shadow": false
-  }
- ],
+ "open": [],
  "day_verdict_sent": {
   "2026-11-02": true,
   "2026-11-04": true,
@@ -21,7 +7,8 @@
   "2026-11-12": true,
   "2026-11-13": true,
   "2026-11-25": true,
-  "2026-12-18": true
+  "2026-12-18": true,
+  "2026-12-29": true
  },
  "breaker_notified": {},
  "squareoff_alert_sent": {}
